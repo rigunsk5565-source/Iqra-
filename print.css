@@ -1,0 +1,11 @@
+@media print{
+ html,body{height:auto;background:#fff}
+ #nav,.view:not(#v-ed),.edtop,.tabs,#form,.pt,#info,#chk,#toast{display:none!important}
+ main{margin:0;padding:0;max-width:none}
+ #edgrid{display:block}
+ #prev,#prev.off{position:static!important;visibility:visible!important;width:auto!important;max-height:none!important;overflow:visible!important;padding:0!important}
+ #pages{zoom:1!important}
+ .page.sheet,.sheet2{margin:0!important;box-shadow:none!important;break-after:page;page-break-after:always}
+ #pages>:last-child{break-after:auto;page-break-after:auto}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>Iqra Question Paper Designer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f5fbf">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/editor.css">
+<link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+<nav id="nav" aria-label="Main"></nav>
+<main>
+  <section id="v-home" class="view"></section>
+  <section id="v-tpls" class="view" hidden></section>
+  <section id="v-saved" class="view" hidden></section>
+  <section id="v-bank" class="view" hidden></section>
+  <section id="v-set" class="view" hidden></section>
+  <section id="v-ed" class="view" hidden>
+    <div class="edtop"><button id="back" class="sm">← Papers</button><span id="sv"></span><button class="sm" data-pv="export">Export paper</button></div>
+    <div class="tabs"><button id="t1" class="on">Edit</button><button id="t2">Preview</button></div>
+    <div id="edgrid">
+      <div id="form"></div>
+      <div id="prev" class="off">
+        <div class="pt">
+          <button class="sm" data-pv="zo" aria-label="Zoom out">−</button><button class="sm" data-pv="zi" aria-label="Zoom in">+</button><button class="sm" data-pv="fit">Fit</button>
+          <button class="sm" data-pv="pp" aria-label="Previous page">‹</button><button class="sm" data-pv="pn" aria-label="Next page">›</button>
+          <button class="sm" data-pv="draft">Save draft</button><button class="sm" data-pv="print">Print</button><button class="sm p" data-pv="pdf">Download PDF</button>
+        </div>
+        <div id="info"></div>
+        <div id="chk" class="card"></div>
+        <div id="pages"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<style id="ps"></style>
+<script src="js/templates.js"></script>
+<script src="js/numbering.js"></script>
+<script src="js/marks.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/pagination.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/pdf.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

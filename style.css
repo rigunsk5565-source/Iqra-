@@ -1,0 +1,30 @@
+:root{--bg:#f4f6f9;--fg:#1c2230;--card:#fff;--line:#d5dae3;--pri:#1f5fbf;--mut:#667085;--ok:#18794e;--warn:#b54708;--err:#b42318;--nav:210px}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 'Noto Sans Bengali',system-ui,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:0 14px;min-height:44px;cursor:pointer}
+button.sm{min-height:40px;padding:0 10px}
+button.p{background:var(--pri);border-color:var(--pri);color:#fff}
+button.big{min-height:54px;font-size:17px;width:100%}
+input,select,textarea{width:100%;min-height:44px;padding:8px;border:1px solid var(--line);border-radius:8px;background:#fff}
+textarea{resize:vertical}
+h2,h3{margin:0 0 8px}
+.mut{color:var(--mut);font-size:13px}
+#nav{position:fixed;z-index:20;left:0;top:0;bottom:0;width:var(--nav);background:var(--card);border-right:1px solid var(--line);padding:12px 8px;display:flex;flex-direction:column;gap:4px}
+#nav button{display:flex;gap:10px;align-items:center;text-align:left;border:0;background:none}
+#nav button.on{background:#e8f0fd;color:var(--pri);font-weight:700}
+main{margin-left:var(--nav);padding:16px;max-width:1500px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}
+.card.err{border-color:var(--err);color:var(--err)}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}.grid4 .card{margin:0}
+.stat{font-size:30px;font-weight:700;line-height:1.1}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.tgrid .card{margin:0}
+.li{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:10px 0;border-top:1px solid var(--line)}
+.li .t{flex:1;min-width:150px;overflow-wrap:anywhere}.li small{display:block;color:var(--mut)}
+#toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#1c2230;color:#fff;padding:10px 16px;border-radius:20px;z-index:50;max-width:90vw}
+@media(max-width:899px){
+ #nav{top:auto;width:auto;right:0;flex-direction:row;border-right:0;border-top:1px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom));gap:0}
+ #nav button{flex:1;flex-direction:column;gap:0;font-size:11px;padding:2px;min-height:52px;justify-content:center;text-align:center}
+ main{margin-left:0;padding:10px 10px 84px}
+}
